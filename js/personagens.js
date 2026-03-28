@@ -50,7 +50,7 @@ export const personagens = [
         desc: 'Yuki Tsukumo é um personagem de Jujutsu Kaisen, uma feiticeira jujutsu de alto nível que é conhecida por sua força e habilidades excepcionais em combate.',
         forca: 150,
         agilidade: 150,
-        jujutsu: 250,
+        jujutsu: 150,
         img: "../assets/personagens/yuki.webp"
     }
 ]

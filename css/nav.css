@@ -1,0 +1,51 @@
+
+
+
+nav{
+    position: fixed;
+    z-index: 100;
+    background-color: rgb(41, 41, 41);
+    width: 100%;
+    font-weight: 500;
+    border-bottom: 1px solid rgb(79, 79, 79);
+    
+}
+
+li{
+    list-style-type: none;
+}
+
+
+.ulNavItens{
+    display: flex;
+    justify-content:left;
+    align-items: center;
+    gap: 50px;
+
+    
+    
+}
+
+.imgLogoSite{
+    width: 150px;
+    margin: 10px;
+    margin-left: 20px;
+    
+}
+
+.divnavbar{
+    display: flex;
+    align-items: center;
+}
+
+
+.liNavItens{
+    padding: 20px;
+    cursor: pointer;
+}
+
+
+.liNavItens:hover{
+    background-color: rgb(64, 64, 64);
+    border-radius: 20px;
+}

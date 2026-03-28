@@ -1,0 +1,143 @@
+main{
+    background-image: url(../assets/wallpaper.avif);
+    height: 100vh;
+    width: 100vw;
+    background: linear-gradient(
+            99deg,
+            rgba(0, 0, 0, 1) 22%,
+            rgba(0, 0, 0, 0.9) 39%,
+            rgba(0, 0, 0, 0.8) 47%,
+            rgba(0, 0, 0, 0.6) 55%,
+            rgba(0, 0, 0, 0.5) 63%,
+            rgba(0, 0, 0, 0.4) 71%), url(../assets/wallpaper.avif);
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+}
+
+
+
+
+
+
+.personagemImg{
+    max-width: 60%;
+    min-width: 50%;
+    
+    
+}
+
+.sectionPersonagens{
+    
+    padding: 20px;
+    border-radius: 5px;
+    display: flex;
+
+}
+
+#descInfo{
+    color: white;
+    width: 300px;
+}
+
+
+.infoPersonagens{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    background-color: rgb(40, 40, 40);
+    padding: 20px;
+    border-radius: 10px;
+    position: absolute;
+    left: 25%;
+    top: 20%;
+}
+
+.containerInfo{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.atributos{
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+    padding: 10px;
+    border-top: 1px solid rgb(79, 79, 79);
+    width: 100%;
+    align-items: center;
+}
+
+#forca{
+    background-color: rgb(29, 29, 29);
+    width: 200px;
+    height: 20px;
+    border-radius: 10px;
+}
+
+#velocidade{
+    background-color: rgb(29, 29, 29);
+    width: 200px;
+    height: 20px;
+    border-radius: 10px;
+}
+
+#jujutsu{
+    background-color: rgb(29, 29, 29);
+    width: 200px;
+    height: 20px;
+    border-radius: 10px;
+}
+
+
+.atributoDescricao{
+    width: 200px;
+    color: rgb(126, 126, 126);
+    margin-top: 50px;
+}
+
+
+
+.iconPersonagem{
+    width: 70px;
+}
+
+.articlePersonagens{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+    cursor: pointer;
+}
+
+
+#atributoForca{
+    height: 100%;
+    width: 0px;
+    background-color: red;
+    border-radius: 20px;
+}
+
+#atributoVelocidade{
+    height: 100%;
+    width: 0px;
+    background-color: green;
+    border-radius: 20px;
+}
+
+#atributoJujutsu{
+    height: 100%;
+    width: 0px;
+    background-color: blue;
+    border-radius: 20px;
+}
+
+
+.containerEscolherPersonagem{
+    position: absolute;
+    left: 700px;
+}

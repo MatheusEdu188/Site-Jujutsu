@@ -49,3 +49,30 @@ li{
     background-color: rgb(64, 64, 64);
     border-radius: 20px;
 }
+
+
+/* mobile */
+
+
+@media (max-width: 600px) {
+    
+    .ulNavItens{
+        gap: 20px;
+    }
+
+    .imgLogoSite{
+        width: 120px;
+    }
+
+    #mudarBackground{
+        font-size: 30px;
+        padding: 5px;
+    }
+    nav{
+        display: flex;
+        justify-content: start;
+        align-items: center;
+        position: relative;
+    }
+
+}
